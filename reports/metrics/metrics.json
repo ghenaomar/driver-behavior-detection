@@ -1,0 +1,8 @@
+{
+  "source_notebook": "legacy_full_workflow_notebook (removed during repository cleanup)",
+  "train_loss": 0.00857631303369999,
+  "train_accuracy": 0.9975290894508362,
+  "test_loss": 0.15033778548240662,
+  "test_accuracy": 0.9725708961486816,
+  "notes": "Extracted from existing notebook outputs without re-running training."
+}

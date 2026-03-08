@@ -1,0 +1,4 @@
+dataset_dir: data/Revitsone-5classes
+model_output_path: models/driverbehaviordetection.h5
+inference_model_path: models/driverbehaviordetection.h5
+reports_dir: reports

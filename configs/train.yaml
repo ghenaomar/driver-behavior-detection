@@ -1,0 +1,35 @@
+classes:
+  - other_activities
+  - safe_driving
+  - talking_phone
+  - texting_phone
+  - turning
+
+image_size: [240, 240]
+batch_size: 32
+test_size: 0.2
+val_size_from_train: 0.2
+random_state: 42
+seed: 42
+epochs: 20
+learning_rate: 0.001
+early_stopping_patience: 10
+
+invalid_images:
+  other_activities:
+    - img_79.jpg
+    - img_4664.jpg
+    - img_7973.jpg
+    - img_13318.jpg
+    - img_13396.jpg
+    - img_13541.jpg
+    - img_13625.jpg
+    - img_20398.jpg
+    - img_22266.jpg
+  turning:
+    - img_8771.jpg
+    - img_62337.jpg
+    - img_67523.jpg
+    - img_70552.jpg
+    - img_84605.jpg
+    - img_101434.jpg
